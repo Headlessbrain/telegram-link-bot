@@ -139,7 +139,7 @@ async def handle_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 def main():
     # Get token from environment variable
-    TOKEN = os.environ.get("8773120781:AAHODUk3kQG2jv2EnaR3qHZ3sjgej1YQX0s")
+    TOKEN = os.environ.get("8773120781:AAFL5AhhSnhY_mhfVS8TrrjRA2DljxEF3R8")
     
     if not TOKEN:
         print("❌ Error: BOT_TOKEN not found!")
